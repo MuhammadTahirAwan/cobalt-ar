@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <title>Cobalt AR: Desk Bot — AI Robot Pet &amp; Buddy</title>
+  <meta name="description" content="Meet Cobalt AR: Desk Bot — your playful 3D augmented reality robot pet and 100% on-device AI desk buddy for iPhone and iPad.">
+  <style>
+    :root {
+      --bg: #080d1d;
+      --surface: rgba(255, 255, 255, 0.05);
+      --border: rgba(255, 255, 255, 0.12);
+      --text: #f3f6ff;
+      --muted: #a6b4d0;
+      --accent: #4aa3ff;
+      --warm: #ff8f3a;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f5f7fc;
+        --surface: #ffffff;
+        --border: rgba(15, 26, 56, 0.10);
+        --text: #101933;
+        --muted: #4b5877;
+        --accent: #1864d6;
+        --warm: #d95f14;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    header, main, footer {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    header {
+      padding-top: 32px;
+      padding-bottom: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand {
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--text);
+      text-decoration: none;
+    }
+    nav {
+      display: flex;
+      gap: 18px;
+      font-size: 0.92rem;
+    }
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    nav a[aria-current="page"], nav a:hover {
+      color: var(--accent);
+    }
+    main {
+      padding-top: 44px;
+      padding-bottom: 56px;
+    }
+    .hero {
+      padding: 34px 28px;
+      border-radius: 24px;
+      background: radial-gradient(circle at top right, rgba(74, 163, 255, 0.18), transparent 55%),
+                  radial-gradient(circle at bottom left, rgba(255, 143, 58, 0.14), transparent 55%),
+                  var(--surface);
+      border: 1px solid var(--border);
+      margin-bottom: 24px;
+    }
+    .eyebrow {
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--warm);
+      margin: 0 0 8px;
+    }
+    h1 {
+      font-size: clamp(2rem, 5vw, 2.8rem);
+      line-height: 1.12;
+      margin: 0 0 12px;
+      letter-spacing: -0.025em;
+    }
+    .hero p {
+      color: var(--muted);
+      font-size: 1.05rem;
+      max-width: 58ch;
+      margin: 0 0 22px;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 11px 18px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, #ff8f3a, #eb5d22);
+      color: #ffffff;
+    }
+    .btn-secondary {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 20px;
+    }
+    .card h2 {
+      font-size: 1.05rem;
+      margin: 0 0 6px;
+    }
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+    a { color: var(--accent); }
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 22px;
+      padding-bottom: 40px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html">Cobalt AR: Desk Bot</a>
+    <nav aria-label="Primary">
+      <a href="index.html" aria-current="page">Overview</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">iPhone &amp; iPad &bull; ARKit &bull; On-Device AI</p>
+      <h1>Meet Cobalt AR: Desk Bot</h1>
+      <p>A playful 3D desk robot pet and private AI buddy that rolls across your real tables and floors, dances with real-time cloth cape physics, remembers what matters to you, and keeps 100% of your data on your device.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="support.html">Support &amp; FAQ</a>
+        <a class="btn btn-secondary" href="privacy.html">Read Privacy Policy</a>
+      </div>
+    </section>
+
+    <section class="grid" aria-label="Highlights">
+      <article class="card">
+        <h2>Real-World AR Physics</h2>
+        <p>Tap anywhere to drive Cobalt across desks and floors with LiDAR occlusion, tread trails, edge tumbles, and rocket recoveries.</p>
+      </article>
+      <article class="card">
+        <h2>Private On-Device AI</h2>
+        <p>Talk naturally by voice or text. Cobalt chats via on-device intelligence and remembers your favorites locally — zero cloud servers.</p>
+      </article>
+      <article class="card">
+        <h2>AR Space + 3D Studio</h2>
+        <p>Drop Cobalt into your room or switch anytime to the glowing 3D Studio turntable with expressive LED eyes, dances, and crystal props.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <span>&copy; 2026 Tahir Awan &bull; Cobalt AR: Desk Bot</span>
+    <span><a href="privacy.html">Privacy Policy</a> &bull; <a href="support.html">Support</a> &bull; <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener noreferrer">Apple EULA</a></span>
+  </footer>
+</body>
+</html>

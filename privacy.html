@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <title>Privacy Policy — Cobalt AR: Desk Bot</title>
+  <meta name="description" content="Privacy Policy for Cobalt AR: Desk Bot — 100% on-device AR robot pet and AI buddy with zero data collection.">
+  <style>
+    :root {
+      --bg: #080d1d;
+      --surface: rgba(255, 255, 255, 0.05);
+      --border: rgba(255, 255, 255, 0.12);
+      --text: #f3f6ff;
+      --muted: #a6b4d0;
+      --accent: #4aa3ff;
+      --warm: #ff8f3a;
+      --ok: #3ad4b4;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f5f7fc;
+        --surface: #ffffff;
+        --border: rgba(15, 26, 56, 0.10);
+        --text: #101933;
+        --muted: #4b5877;
+        --accent: #1864d6;
+        --warm: #d95f14;
+        --ok: #0d8a70;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    header, main, footer {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    header {
+      padding-top: 32px;
+      padding-bottom: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand {
+      font-weight: 700;
+      font-size: 1.05rem;
+      letter-spacing: -0.01em;
+      color: var(--text);
+      text-decoration: none;
+    }
+    nav {
+      display: flex;
+      gap: 18px;
+      font-size: 0.92rem;
+    }
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    nav a[aria-current="page"], nav a:hover {
+      color: var(--accent);
+    }
+    main {
+      padding-top: 34px;
+      padding-bottom: 56px;
+    }
+    h1 {
+      font-size: clamp(1.8rem, 4vw, 2.35rem);
+      line-height: 1.18;
+      margin: 0 0 8px;
+      letter-spacing: -0.02em;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin: 0 0 26px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: color-mix(in srgb, var(--ok) 14%, transparent);
+      border: 1px solid color-mix(in srgb, var(--ok) 35%, transparent);
+      color: var(--ok);
+      font-size: 0.84rem;
+      font-weight: 600;
+      margin-bottom: 24px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px 24px;
+      margin-bottom: 18px;
+    }
+    h2 {
+      font-size: 1.15rem;
+      margin: 0 0 10px;
+      letter-spacing: -0.01em;
+    }
+    p { margin: 0 0 12px; color: var(--text); }
+    p:last-child { margin-bottom: 0; }
+    ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 8px;
+      color: var(--text);
+    }
+    li:last-child { margin-bottom: 0; }
+    a { color: var(--accent); }
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 22px;
+      padding-bottom: 40px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html">Cobalt AR: Desk Bot</a>
+    <nav aria-label="Primary">
+      <a href="index.html">Overview</a>
+      <a href="privacy.html" aria-current="page">Privacy Policy</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="meta">App: <strong>Cobalt AR: Desk Bot</strong> (Cobalt AR) &bull; Developer: Tahir Awan &bull; Effective Date: December 2026</p>
+    <div class="badge">100% On-Device &bull; Zero Data Collected &bull; Zero Ads &bull; Zero Tracking</div>
+
+    <section class="card">
+      <h2>1. Summary — No Personal Data Collection</h2>
+      <p><strong>Cobalt AR: Desk Bot</strong> is engineered from the ground up to run privately on your iPhone and iPad. We do <strong>not</strong> collect, store on external servers, sell, or share any personal information.</p>
+      <ul>
+        <li>No account registration or login is required.</li>
+        <li>No third-party analytics, advertising SDKs, or cross-app tracking frameworks are included.</li>
+        <li>No external backend servers receive your camera feed, voice audio, AI conversations, or memories.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>2. Camera &amp; Augmented Reality (ARKit / RealityKit)</h2>
+      <p>When you enter <strong>AR Space</strong>, Cobalt AR requests access to your device camera exclusively to detect desks, tables, floors, lighting conditions, and real-world occlusion so Cobalt can drive and interact in your space.</p>
+      <p>Camera frames and depth data are processed in real time solely on your device by Apple's ARKit and RealityKit frameworks. They are never recorded by us, never saved to disk, and never transmitted off your device. You can also use <strong>3D Studio Mode</strong> at any time without enabling the camera.</p>
+    </section>
+
+    <section class="card">
+      <h2>3. Microphone &amp; Speech Recognition</h2>
+      <p>Microphone and Speech Recognition permissions are optional and requested only when you tap to talk with Cobalt. Cobalt uses Apple's native Speech framework and enforces on-device speech recognition whenever supported by your device and language. We never record, store, or transmit your voice audio to any developer or third-party server.</p>
+    </section>
+
+    <section class="card">
+      <h2>4. On-Device AI, Safety Guardrails &amp; Encrypted Local Memory</h2>
+      <p>Cobalt's conversational responses run privately on your device using Apple's on-device intelligence frameworks and built-in family-friendly content safety guardrails. Active conversation messages remain in temporary in-memory session storage only and are cleared when you start a new chat or close the app.</p>
+      <p>Personal facts you choose to teach Cobalt (such as your name, favorites, or projects) are stored strictly on your device inside Apple's hardware-encrypted <strong>iOS Keychain</strong> (<code>WhenUnlockedThisDeviceOnly</code>), which protects them while your device is locked and excludes them from external cloud backups. Non-personal UI preferences (such as voice style and Studio sky theme) are stored locally in <code>UserDefaults</code>.</p>
+      <p>You remain in full control of your local data: you can inspect, delete individual memories, or permanently wipe all chat history and encrypted memories at any time in <strong>Settings &amp; Privacy &rarr; Erase Chat History &amp; Memories</strong>, or by uninstalling the app.</p>
+    </section>
+
+    <section class="card">
+      <h2>5. In-App Purchases &amp; Subscriptions</h2>
+      <p>Optional <strong>Cobalt Pro</strong> upgrades (Monthly Subscription, Annual Subscription with optional free trial, and one-time Lifetime Unlock) are processed exclusively by Apple through StoreKit 2 and the App Store. We do not receive or store your credit card, billing address, or Apple Account credentials.</p>
+      <p>Auto-renewable subscriptions automatically renew unless canceled at least 24 hours before the end of the current billing period. You can manage or cancel subscriptions anytime in your Apple Account Settings. Use of Cobalt AR is governed by Apple's <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener noreferrer">Standard Licensed Application End User License Agreement (EULA)</a>.</p>
+    </section>
+
+    <section class="card">
+      <h2>6. Children's Privacy</h2>
+      <p>Cobalt AR is a general-audience entertainment companion and does not knowingly collect personal information from anyone, including children under the age of 13, because no personal data is ever transmitted off the user's device.</p>
+    </section>
+
+    <section class="card">
+      <h2>7. Changes &amp; Contact</h2>
+      <p>If we ever update this Privacy Policy, we will post the revised version on this page with an updated effective date. For any privacy questions or support requests, please email us at <a href="mailto:tahirawanarg@gmail.com">tahirawanarg@gmail.com</a>.</p>
+    </section>
+  </main>
+
+  <footer>
+    <span>&copy; 2026 Tahir Awan &bull; Cobalt AR: Desk Bot</span>
+    <span><a href="support.html">Support &amp; FAQ</a> &bull; <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener noreferrer">Terms of Use (Apple EULA)</a></span>
+  </footer>
+</body>
+</html>
